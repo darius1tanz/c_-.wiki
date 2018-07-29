@@ -7,4 +7,9 @@ https://stackoverflow.com/questions/41317224/how-can-i-make-my-program-run-on-st
 
 https://stackoverflow.com/questions/15913202/add-application-to-startup-registry
 
+## C++ add registry key
+
+
+https://stackoverflow.com/questions/15009167/c-add-registry-key
+
 
