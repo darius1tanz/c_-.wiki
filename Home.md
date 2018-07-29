@@ -17,3 +17,12 @@ https://stackoverflow.com/questions/15009167/c-add-registry-key
 https://docs.microsoft.com/en-us/windows/desktop/setupapi/run-and-runonce-registry-keys
 
 
+## How can I read a key value of Registry and print it to the screen with the MessageBox()
+
+https://stackoverflow.com/questions/10675705/how-can-i-read-a-key-value-of-registry-and-print-it-to-the-screen-with-the-mess
+
+##   Creating registry keys
+
+http://www.cplusplus.com/forum/general/50264/
+
+http://www.cplusplus.com/forum/windows/58636/
